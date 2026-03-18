@@ -1,5 +1,5 @@
 ## Hi there 👋
-My name is Mustafa Mohsin and I'm an Intermediate Systems Developer at The Co-operators!
+My name is Mustafa Mohsin and I'm an Senior Systems Developer at The Co-operators!
 
 ### Endeavours 👯
 - Captain and President of the Laurier Cricket Team
@@ -21,13 +21,14 @@ My name is Mustafa Mohsin and I'm an Intermediate Systems Developer at The Co-op
 ![alt text](https://cdn.iconscout.com/icon/free/png-64/jest-3629451-3031514.png)
 
 ### Software tools 🛠️
-- Postman, Jenkins, Splunk, BitBucket, Git, Heroku, JIRA
+- Postman, Jenkins, Splunk, BitBucket, Git, Heroku, JIRA, Azure, OpenAI, Azure AI, Logic Apps
 
 ### Certifications 
 - Salesforce
 - SDLC 
 - Bloomberg Analytics
-- Microsoft Excel Specialist 
+- Microsoft Excel Specialist
+- Microsoft Azure AI
 
 ### You can reach me at :e-mail: 
 - Email: mustafa.mohsiny@gmail.com
