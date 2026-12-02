@@ -1,5 +1,5 @@
 ## Hi there 👋
-My name is Mustafa Mohsin and I'm an Senior Systems Developer at The Co-operators!
+My name is Mustafa Mohsin, and I'm a Senior Systems Developer at The Co-operators. Working at the center of AI Integration & Development at the KDC!
 
 ### Endeavours 👯
 - Captain and President of the Laurier Cricket Team
@@ -21,7 +21,7 @@ My name is Mustafa Mohsin and I'm an Senior Systems Developer at The Co-operator
 ![alt text](https://cdn.iconscout.com/icon/free/png-64/jest-3629451-3031514.png)
 
 ### Software tools 🛠️
-- Postman, Jenkins, Splunk, BitBucket, Git, Heroku, JIRA, Azure, OpenAI, Azure AI, Logic Apps
+- Postman, Jenkins, Splunk, Bitbucket, GitHub, GitHub Actions, Heroku, JIRA, Azure, OpenAI, Azure AI, Microsoft Logic Apps, Copilot.
 
 ### Certifications 
 - Salesforce
@@ -29,6 +29,9 @@ My name is Mustafa Mohsin and I'm an Senior Systems Developer at The Co-operator
 - Bloomberg Analytics
 - Microsoft Excel Specialist
 - Microsoft Azure AI
+- Databricks AI Agents
+- Software Architecture
+- Microsoft Security Essentials
 
 ### You can reach me at :e-mail: 
 - Email: mustafa.mohsiny@gmail.com
